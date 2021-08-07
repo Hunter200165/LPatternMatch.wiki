@@ -6,4 +6,21 @@
 
 There it is explained how to use unit itself and its particular methods.
 
-On the right side you might find useful info for you
+You can use table of contents or sidebar to navigate
+
+# Table of contents
+
+- [Root of wiki](https://github.com/Hunter200165/LPatternMatch/wiki)
+    - [Table of contents](https://github.com/Hunter200165/LPatternMatch/wiki#table-of-contents)
+
+- [Interface of an engine](https://github.com/Hunter200165/LPatternMatch/wiki/Interface#interface-of-lpatternmatchcore-unit):
+    - [TLPMResult](https://github.com/Hunter200165/LPatternMatch/wiki/Interface#tlpmresult)
+    - [TLPMString](https://github.com/Hunter200165/LPatternMatch/wiki/Interface#tlpmstring)
+    - [TLPMChar](https://github.com/Hunter200165/LPatternMatch/wiki/Interface#tlpmcharplpmchar)
+    - [PLPMChar](https://github.com/Hunter200165/LPatternMatch/wiki/Interface#tlpmcharplpmchar)
+    - [TLPMCapture](https://github.com/Hunter200165/LPatternMatch/wiki/Interface#tlpmcapture)
+    - [TLPMMatchState](https://github.com/Hunter200165/LPatternMatch/wiki/Interface#tlpmmatchstate)
+
+- [Information about Unicode in LPM](https://github.com/Hunter200165/LPatternMatch/wiki/Unicode)
+
+- [Example of usage](https://github.com/Hunter200165/LPatternMatch/wiki/Example-code-and-usage)
