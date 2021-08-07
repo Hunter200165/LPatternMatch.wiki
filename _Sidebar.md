@@ -1,4 +1,5 @@
 - [Root of wiki](https://github.com/Hunter200165/LPatternMatch/wiki)
+    - [Table of contents](https://github.com/Hunter200165/LPatternMatch/wiki#table-of-contents)
 
 - [Interface of an engine](https://github.com/Hunter200165/LPatternMatch/wiki/Interface#interface-of-lpatternmatchcore-unit):
     - [TLPMResult](https://github.com/Hunter200165/LPatternMatch/wiki/Interface#tlpmresult)
@@ -9,5 +10,7 @@
     - [TLPMMatchState](https://github.com/Hunter200165/LPatternMatch/wiki/Interface#tlpmmatchstate)
 
 - [Information about Unicode in LPM](https://github.com/Hunter200165/LPatternMatch/wiki/Unicode)
+    - [Turning it on and off](https://github.com/Hunter200165/LPatternMatch/wiki/Unicode#turning-it-on-and-off)
+    - [Using static ranges](https://github.com/Hunter200165/LPatternMatch/wiki/Unicode#using-static-ranges)
 
 - [Example of usage](https://github.com/Hunter200165/LPatternMatch/wiki/Example-code-and-usage)
